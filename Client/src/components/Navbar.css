@@ -1,0 +1,21 @@
+header{
+  display: flex;
+  justify-content: space-evenly;
+  padding: 20px;
+  background-color: whitesmoke;
+  position: sticky;
+  top: 0;
+}
+
+nav{
+  display: flex;
+  gap: 5rem;
+}
+
+.text{
+  text-decoration: none;
+  color: rgb(21, 38, 54);
+}
+.active{
+  color: rgb(178, 72, 11);
+}
